@@ -46,3 +46,7 @@ cd ../question3-banking-transactions && mvn clean verify
 ```
 
 GitHub Actions runs all three Maven builds automatically through `.github/workflows/ci.yml`.
+
+## GitHub Actions Success Evidence
+
+The successful Actions run screenshot is stored at `GitHub-Actions-success.png`.
