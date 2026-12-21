@@ -1,0 +1,63 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------< edu.assignment:fraud-detection-system >----------------
+[INFO] Building fraud-detection-system 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 24989 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ fraud-detection-system ---
+[INFO] Deleting C:\Users\Cyber Lab\Desktop\2023007\SE423L\question2-fraud-detection\target
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ fraud-detection-system ---
+[INFO] skip non existing resourceDirectory C:\Users\Cyber Lab\Desktop\2023007\SE423L\question2-fraud-detection\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:compile (default-compile) @ fraud-detection-system ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 8 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ fraud-detection-system ---
+[INFO] skip non existing resourceDirectory C:\Users\Cyber Lab\Desktop\2023007\SE423L\question2-fraud-detection\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.16.0:testCompile (default-testCompile) @ fraud-detection-system ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 1 source file with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ fraud-detection-system ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running edu.assignment.fraud.FraudDetectionTest
+mvn : Dec 21, 2026 10:34:25 AM edu.assignment.fraud.AuditLog rejected
+At line:2 char:85
++ ... detection'; mvn -B clean verify *> 'C:\Users\Cyber Lab\Desktop\202300 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Dec 21, 2026 10...ditLog rejected:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+WARNING: AUDIT 2026-12-21T05:34:25.556596700Z REJECTED T4 EVALUATION_FAILURE_FAIL_SAFE
+Dec 21, 2026 10:34:25 AM edu.assignment.fraud.AuditLog accepted
+INFO: AUDIT 2026-12-21T05:34:25.572108900Z ACCEPTED T5
+Dec 21, 2026 10:34:25 AM edu.assignment.fraud.AuditLog rejected
+WARNING: AUDIT 2026-12-21T05:34:25.573108400Z REJECTED T6 AI_FRAUD_RULE
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap 
+classpath has been appended
+Dec 21, 2026 10:34:26 AM edu.assignment.fraud.AuditLog rejected
+WARNING: AUDIT 2026-12-21T05:34:26.670005700Z REJECTED T3 AI_FRAUD_RULE
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.188 s -- in edu.assignment.fraud.FraudDetectionTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 8, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.5.1:jar (default-jar) @ fraud-detection-system ---
+[INFO] Building jar: C:\Users\Cyber Lab\Desktop\2023007\SE423L\question2-fraud-detection\target\fraud-detection-system-1.0-SNAPSHOT.jar
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  4.816 s
+[INFO] Finished at: 2026-12-21T10:34:27+05:00
+[INFO] ------------------------------------------------------------------------

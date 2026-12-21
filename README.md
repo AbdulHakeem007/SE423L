@@ -33,7 +33,7 @@ This is an **academic lab archive**, not a production application.
 | `question2-fraud-detection` | Fraud detection refactoring and defensive programming |
 | `question3-banking-transactions` | Concurrent banking transaction processing |
 
-The consolidated Word report is available as `Three_Java_Assignment_Report.docx`.
+The consolidated Word report is available as `2023007_LabFinalReport.docx`.
 
 ### Build and test
 
@@ -46,6 +46,9 @@ cd ../question3-banking-transactions && mvn clean verify
 ```
 
 GitHub Actions runs all three Maven builds automatically through `.github/workflows/ci.yml`.
+The [SE423L repository](https://github.com/AbdulHakeem007/SE423L) contains all projects.
+The [latest successful Actions run](https://github.com/AbdulHakeem007/SE423L/actions/runs/50735311591)
+passed the AI Examination, Fraud Detection, and Banking Transactions jobs.
 
 ## GitHub Actions Success Evidence
 
