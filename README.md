@@ -24,3 +24,25 @@ Toggle individual demos inside `main` if you prefer running one section at a tim
 
 ## Note
 This is an **academic lab archive**, not a production application.
+
+## Java Assignment Projects
+
+| Project | Main implementation |
+|---|---|
+| `question1-ai-examination` | AI-based online examination system |
+| `question2-fraud-detection` | Fraud detection refactoring and defensive programming |
+| `question3-banking-transactions` | Concurrent banking transaction processing |
+
+The consolidated Word report is available as `Three_Java_Assignment_Report.docx`.
+
+### Build and test
+
+Each project is a Maven project using Java 17:
+
+```bash
+cd question1-ai-examination && mvn clean verify
+cd ../question2-fraud-detection && mvn clean verify
+cd ../question3-banking-transactions && mvn clean verify
+```
+
+GitHub Actions runs all three Maven builds automatically through `.github/workflows/ci.yml`.

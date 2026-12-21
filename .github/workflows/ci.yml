@@ -1,0 +1,55 @@
+name: SE423L Java Maven CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  examination:
+    name: AI Examination
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: question1-ai-examination
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+          cache-dependency-path: question1-ai-examination/pom.xml
+      - run: mvn -B clean verify
+
+  fraud:
+    name: Fraud Detection
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: question2-fraud-detection
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+          cache-dependency-path: question2-fraud-detection/pom.xml
+      - run: mvn -B clean verify
+
+  banking:
+    name: Banking Transactions
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: question3-banking-transactions
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+          cache: maven
+          cache-dependency-path: question3-banking-transactions/pom.xml
+      - run: mvn -B clean verify
